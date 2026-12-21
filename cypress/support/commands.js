@@ -1,9 +1,9 @@
 Cypress.Commands.add('login', () => {
   cy.visit('/entrar')
   cy.get('input[name="email"]')
-    .type('mobowi3625@trackden.com')
+    .type(Cypress.env('USER_EMAIL'))
   cy.get('input[name="password"]')
-    .type('@Teste2305')
+    .type(Cypress.env('USER_PASSWORD'), { log: false })
   cy.get('button[type="submit"]')
     .click()
   cy.get('button > span:contains("Minha conta")')
@@ -13,7 +13,7 @@ Cypress.Commands.add('login', () => {
 Cypress.Commands.add('invalid_login', () => {
   cy.visit('/entrar')
   cy.get('input[name="email"]')
-    .type('mobowi3625@trackden.com')
+    .type(Cypress.env('USER_EMAIL'))
   cy.get('input[name="password"]')
     .type('123456')
   cy.get('button[type="submit"]')

@@ -1,3 +1,4 @@
 node_modules/
 reports/
-screenshots/
+screenshots/cypress.env.json
+.env

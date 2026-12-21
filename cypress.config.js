@@ -11,7 +11,7 @@ module.exports = defineConfig({
       charts: true,
     },
     cypressQaseReporterReporterOptions: {
-      apiToken: '40edabaa1011904309abfa33ddfcd5e8de80ff1fd58c55836505f5129e5c4cc6',
+      apiToken: process.env.QASE_API_TOKEN, // never commit tokens: export QASE_API_TOKEN=...
       projectCode: 'CTH',
       logging: true,
       basePath: 'https://api.qase.io/v1',
